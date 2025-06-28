@@ -3,7 +3,7 @@
 
 ## Summary
 
-TODO
+Some nice little wrappers around `zio-test` to improve usability of specs.
 
 ## Use This Library
 

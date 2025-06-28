@@ -3,7 +3,10 @@
 
 ## Summary
 
-TODO
+Provides core helpers for the oxygen ecosystem, including:
+- syntax (.some, .asRight, .traverse)
+- typeclasses (classic FP typeclasses)
+- formatting (IndentedString, ColorString)
 
 ## Use This Library
 

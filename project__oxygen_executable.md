@@ -3,7 +3,7 @@
 
 ## Summary
 
-TODO
+Integrate [oxygen-cli](project__oxygen_cli) and [oxygen-zio](project__oxygen_zio) to quickly create CLIs in scala.
 
 ## Use This Library
 

@@ -3,7 +3,8 @@
 
 ## Summary
 
-TODO
+Typeclass derivation for the enlightened. The opinion of this library is that Mirrors are dead.  
+With the right utilities, deriving typeclasses using macros is easier, safer, and generates significantly more efficient code.
 
 ## Use This Library
 

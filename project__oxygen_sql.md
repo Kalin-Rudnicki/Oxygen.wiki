@@ -3,7 +3,9 @@
 
 ## Summary
 
-TODO
+`WORK IN PROGRESS` : Library is currently undergoing significant changes.
+
+Interact with a postgres database using pure scala. This library can also manage your database migrations based on your model definitions.
 
 ## Use This Library
 

@@ -3,7 +3,9 @@
 
 ## Summary
 
-TODO
+`WORK IN PROGRESS` : Currently only barebones codecs. Improvements coming soon to add additional configurability and efficiency.
+
+Straight-forward json library for scala which leverages [oxygen-meta](project__oxygen_meta) for efficient typeclass derivation.
 
 ## Use This Library
 

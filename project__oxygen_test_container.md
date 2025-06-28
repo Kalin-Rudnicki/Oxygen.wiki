@@ -3,7 +3,7 @@
 
 ## Summary
 
-TODO
+Spin up and auto tear down containers for your tests.
 
 ## Use This Library
 

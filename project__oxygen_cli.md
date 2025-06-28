@@ -3,7 +3,7 @@
 
 ## Summary
 
-TODO
+Parse command line arguments in scala!
 
 ## Use This Library
 

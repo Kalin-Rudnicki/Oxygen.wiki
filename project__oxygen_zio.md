@@ -3,7 +3,7 @@
 
 ## Summary
 
-TODO
+Misc utilities to add to zio.
 
 ## Use This Library
 
