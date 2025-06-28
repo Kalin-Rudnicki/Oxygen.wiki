@@ -6,6 +6,8 @@
 Typeclass derivation for the enlightened. The opinion of this library is that Mirrors are dead.  
 With the right utilities, deriving typeclasses using macros is easier, safer, and generates significantly more efficient code.
 
+Check out the [macro video series](https://youtube.com/playlist?list=PLdN_zFyLBVR8jQFNsBzwdPKxIZhD033oa&si=6tFRh1cJG3F4Nb24) for some good examples to get started!
+
 ## Use This Library
 
 [Badge-SonatypeReleases]: https://img.shields.io/maven-central/v/io.github.kalin-rudnicki/oxygen-meta_3?style=for-the-badge&label=Latest%20Version&color=%235E9E1A
