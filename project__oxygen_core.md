@@ -7,7 +7,13 @@ TODO
 
 ## Use This Library
 
-TODO
+[Badge-SonatypeReleases]: https://img.shields.io/maven-central/v/io.github.kalin-rudnicki/oxygen-core_3?style=for-the-badge&label=Latest%20Version&color=%235E9E1A
+[Link-SonatypeReleases]: https://mvnrepository.com/artifact/io.github.kalin-rudnicki/oxygen-core_3
+[![Release Artifacts][Badge-SonatypeReleases]][Link-SonatypeReleases]
+
+```scala
+libraryDependencies += "io.github.kalin-rudnicki" %% "oxygen-core" % "<latest-version-above>"
+```
 
 ## Highlights
 
